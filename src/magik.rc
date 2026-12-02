@@ -1,0 +1,9 @@
+#define IDI_ICON1 101
+#define IDI_ICON2 102
+#define IDI_ICON3 103
+#define IDI_ICON4 104
+
+IDI_ICON1 ICON "../ui/icon 256.ico"
+IDI_ICON2 ICON "../ui/icon 48.ico"
+IDI_ICON3 ICON "../ui/icon 32.ico"
+IDI_ICON4 ICON "../ui/icon 16.ico"
